@@ -37,6 +37,8 @@ help.html           How the documentation is organised
 assets/style.css    Shared styles (light and dark)
 assets/search.js    Search box and table filters
 assets/logo.svg     The "Qu" icon
+assets/logo-96.png  The same icon as a PNG, for search results
+favicon.ico         The same icon again, for tools that look for this file
 ```
 
 The site is plain HTML and CSS with no build step, so GitHub Pages serves it
