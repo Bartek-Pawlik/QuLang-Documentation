@@ -36,10 +36,23 @@ index-all.html      A–Z index
 help.html           How the documentation is organised
 assets/style.css    Shared styles (light and dark)
 assets/search.js    Search box and table filters
+assets/highlight.js Colours the QuLang examples
 assets/logo.svg     The "Qu" icon
 assets/logo-96.png  The same icon as a PNG, for search results
 favicon.ico         The same icon again, for tools that look for this file
+tools/check.py      Checks the examples and links
 ```
 
 The site is plain HTML and CSS with no build step, so GitHub Pages serves it
 as it is. To view it locally, open `index.html` in a browser.
+
+## Checking the pages
+
+```
+py tools/check.py
+```
+
+This runs every example on the site through the real `qu parse`, checks that
+the error messages shown are the ones `qu` gives, and looks for broken links.
+It needs Rust and the QuLang repo in the folder next to this one. On Mac and
+Linux it's `python3` instead of `py`.
