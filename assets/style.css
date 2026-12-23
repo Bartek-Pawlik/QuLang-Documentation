@@ -71,6 +71,9 @@ a:hover, a:focus-visible { color: var(--link-hover); text-decoration: underline;
 
 code, pre { font-family: var(--mono); font-size: 0.92em; }
 
+/* Some code fonts draw >= as one symbol. Show what you'd actually type. */
+code, pre { font-variant-ligatures: none; }
+
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .skip { position: absolute; left: -9999px; }
@@ -241,6 +244,28 @@ pre.example {
     overflow-x: auto;
 }
 
+/* What qu prints, shown under the policy that caused it. */
+pre.output {
+    margin: 0;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--error-fg);
+    border-radius: var(--radius);
+    overflow-x: auto;
+}
+
+.example + .output { margin-top: 8px; }
+.section p { max-width: 780px; }
+.section h3 { margin-top: 22px; }
+
+/* The colours highlight.js gives to QuLang code. */
+.qu-keyword { color: var(--keyword-fg); font-weight: 600; }
+.qu-algorithm { color: var(--section-fg); }
+.qu-value { color: var(--command-fg); }
+.qu-name { color: var(--heading); font-weight: 600; }
+.qu-comment { color: var(--muted); font-style: italic; }
+.qu i { color: var(--muted); }
+
 .callout {
     margin-top: 16px;
     padding: 8px 12px;
@@ -334,6 +359,7 @@ table.summary tbody tr:last-child td { border-bottom: 0; }
 table.summary tbody tr:hover { background: var(--surface); }
 table.summary td:first-child { white-space: nowrap; }
 table.summary td:first-child a { font-weight: 600; }
+table.summary td.message { white-space: normal; width: 48%; }
 
 /* ---- Index page ---- */
 
